@@ -1,4 +1,4 @@
-Project
+## laravel-sql-query-builder-project
 
 A Laravel project for practicing CRUD operations with controllers and a Blade UI.
 
